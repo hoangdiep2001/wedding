@@ -865,7 +865,7 @@ main{
 }
 
 .count-down {
-    background: var(--primary-color);
+    /* background: var(--primary-color); */
     border-radius: 23px;
     display: flex;
     flex-direction: column;
