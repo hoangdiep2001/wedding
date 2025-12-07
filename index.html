@@ -458,13 +458,13 @@
                         Kim Ngân
                     </div>
                     <div class="banner-date">
-                        <span class="day_name" data-aos="fade-right" data-aos-duration="3000">Tháng
-                            11</span>
-                        <span class="banner_date" data-aos="fade" data-aos-duration="3000">25</span>
-                        <span class="banner_month" data-aos="fade-left" data-aos-duration="3000">2025</span>
+                        <span class="day_name" data-aos="fade-right" data-aos-duration="3000">Together</span>
+                        <span class="banner_date" id="banner-days-count" data-aos="fade" data-aos-duration="3000">0</span>
+                        <span class="banner_month" data-aos="fade-left" data-aos-duration="3000">Days</span>
                     </div>
                     <div class="banner-location" data-aos="fade-up" data-aos-duration="3000">
-                        <p class="script-font">Lễ Thành Hôn</p>
+                        <p class="script-font">We Are Married</p>
+                        <p style="font-size: 18px; margin-top: 10px; font-weight: 500;" id="banner-anniversary-text">Ngày 25 tháng 11 năm 2025</p>
 
                         <p class="banner_location_name">Tư Gia Nhà Trai</p>
                         <p class="banner_location_adress">Thôn 6, xã Kông Bơ La, tỉnh Gia Lai</p>
@@ -531,38 +531,42 @@
             <div class="count-down section-countdown img_bg bg_overlay" style="background-image:url(images/TUS_3335.JPG)">
 
                 <h2 style="font-size: 20px;margin-top:140px;" class="section-title">
-                    CÙNG ĐẾM NGƯỢC THỜI GIAN </h2>
+                    KỶ NIỆM NGÀY CƯỚI </h2>
+                <p id="milestone-message" style="font-size: 16px; margin-top: 10px; color: rgba(255,255,255,0.9); font-style: italic;"></p>
                 <svg class="heartbeat" width="34" height="34" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path fill="#ef0472" d="M16.5 13.287c-2.475-2.716-5.5-.712-5.5 2.112c0 2.56 1.814 4.035 3.358 5.292l.044.036l.427.35c.571.475 1.121.923 1.671.923s1.1-.448 1.671-.923C19.789 19.73 22 18.224 22 15.399c0-.927-.326-1.767-.853-2.38c-1.075-1.251-2.985-1.556-4.647.268Z">
                     </path>
                     <path fill="#f1ebe4" d="M8.106 18.247C5.298 16.083 2 13.542 2 9.137C2 4.274 7.5.825 12 5.501C16.5.825 22 4.274 22 9.137c0 .834-.118 1.6-.329 2.31a4.203 4.203 0 0 0-2.619-.947c-.89-.005-1.758.274-2.553.81c-1.39-.933-2.956-1.058-4.33-.395c-1.635.79-2.669 2.556-2.669 4.484c0 2.306 1.149 3.923 2.342 5.095c-.948-.076-1.897-.808-2.88-1.583c-.277-.219-.564-.44-.856-.664Z">
                     </path>
                 </svg>
-                <div class="uk-grid-small uk-child-width-1-4 uk-margin uk-flex-center" uk-grid="" uk-countdown="date: 2025-11-25 11:00:00">
+                <div class="uk-grid-small uk-child-width-1-4 uk-margin uk-flex-center" uk-grid="" id="wedding-anniversary-counter">
                     <div>
                         <div class="uk-padding-small blur-bg uk-flex uk-flex-center uk-flex-middle uk-border-rounded uk-flex-column text-white">
-                            <div class="uk-countdown-number uk-countdown-days "></div>
+                            <div class="anniversary-number" id="anniversary-days">0</div>
                             <div class="uk-countdown-label uk-margin-small uk-text-center ">Ngày</div>
                         </div>
                     </div>
                     <div>
                         <div class="uk-padding-small blur-bg uk-flex uk-flex-center uk-flex-middle uk-border-rounded uk-flex-column text-white">
-                            <div class="uk-countdown-number uk-countdown-hours"></div>
+                            <div class="anniversary-number" id="anniversary-hours">0</div>
                             <div class="uk-countdown-label uk-margin-small uk-text-center ">Giờ</div>
                         </div>
                     </div>
                     <div>
                         <div class="uk-padding-small blur-bg uk-flex uk-flex-center uk-flex-middle uk-border-rounded uk-flex-column text-white">
-                            <div class="uk-countdown-number uk-countdown-minutes"></div>
+                            <div class="anniversary-number" id="anniversary-minutes">0</div>
                             <div class="uk-countdown-label uk-margin-small uk-text-center ">Phút</div>
                         </div>
                     </div>
                     <div>
                         <div class="uk-padding-small blur-bg uk-flex uk-flex-center uk-flex-middle uk-border-rounded uk-flex-column text-white">
-                            <div class="uk-countdown-number uk-countdown-seconds"></div>
+                            <div class="anniversary-number" id="anniversary-seconds">0</div>
                             <div class="uk-countdown-label uk-margin-small uk-text-center ">Giây</div>
                         </div>
                     </div>
+                </div>
+                <div id="love-quote" style="margin-top: 30px; padding: 15px 20px; background: rgba(255,255,255,0.1); border-radius: 15px; backdrop-filter: blur(10px); max-width: 600px; text-align: center;">
+                    <p style="font-size: 14px; color: rgba(255,255,255,0.95); font-style: italic; margin: 0;"></p>
                 </div>
             </div>
 
@@ -1049,7 +1053,6 @@
     <script src="js/swiper-bundle.min.js" id="swiper slide-js"></script>
     <script src="js/scrollreveal.min.js" id="scrollrevea-js"></script>
     <script src="js/main-wedding.js" id="main wedding-js"></script>
-    <script src="css/style.css" id="comment-reply-js" async="" data-wp-strategy="async"></script>
 
 
 

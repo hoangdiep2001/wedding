@@ -1,6 +1,9 @@
  // preloader
- const preloader  = document.getElementById('preloader')
- document.addEventListener("DOMContentLoaded",setTimeout(function pre() {
- preloader.classList.add('uk-hidden')
- 
- },500) );
+ const preloader = document.getElementById('preloader');
+ if (preloader) {
+     document.addEventListener("DOMContentLoaded", function() {
+         setTimeout(function() {
+             preloader.classList.add('uk-hidden');
+         }, 500);
+     });
+ }
