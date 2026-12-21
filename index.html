@@ -21,6 +21,7 @@
 
     <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
     <link rel="dns-prefetch" href="//unpkg.com">
+    <link rel="preload" as="image" href="images/logo.webp" type="image/webp">
 
 
     <style id="wp-emoji-styles-inline-css">
@@ -435,7 +436,11 @@
     <div id="preloader" class="uk-position-fixed uk-background-muted uk-position-z-index" style=" left: 0; bottom:0; top:0; width: 100%; z-index:99999;">
 
         <div class="uk-position-center uk-text-center">
-            <img src="images/logo-doc3.png" alt="" style="max-width: 150px;" class="uk-animation-slide-top">
+            <!-- Logo: small (12 KB) and preloaded in <head> so it shows on the loading screen right away -->
+            <picture>
+                <source srcset="images/logo.webp" type="image/webp">
+                <img src="images/logo.png" alt="Kim Ngân - Đình Điệp" width="161" height="164" fetchpriority="high" class="uk-animation-slide-top" style="display:block; margin:0 auto 12px;">
+            </picture>
 
             <h2 class="uk-text-center uk-marign-remove uk-text-bold uk-h4  uk-animation-slide-bottom">
                 Đình Điệp
