@@ -424,6 +424,7 @@
     </style>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/intro.css">
     <script src="js/wp-emoji-release.min.js" defer=""></script>
 </head>
 
@@ -432,25 +433,51 @@
     <!-- Hearts container (decorative) -->
     <div id="hearts-container" aria-hidden="true"></div>
 
-    <!-- PRELOAD -->
-    <div id="preloader" class="uk-position-fixed uk-background-muted uk-position-z-index" style=" left: 0; bottom:0; top:0; width: 100%; z-index:99999;">
-
-        <div class="uk-position-center uk-text-center">
-            <!-- Logo: small (12 KB) and preloaded in <head> so it shows on the loading screen right away -->
-            <picture>
-                <source srcset="images/logo.webp" type="image/webp">
-                <img src="images/logo.png" alt="Kim Ngân - Đình Điệp" width="161" height="164" fetchpriority="high" class="uk-animation-slide-top" style="display:block; margin:0 auto 12px;">
-            </picture>
-
-            <h2 class="uk-text-center uk-marign-remove uk-text-bold uk-h4  uk-animation-slide-bottom">
-                Đình Điệp
-                ❤️
-                Kim Ngân </h2>
-
+    <!-- INTRO: logo xẻ đôi cùng màn -->
+    <div id="intro" class="intro" aria-hidden="true">
+        <div class="intro__half intro__half--l">
+            <div class="intro__inner">
+                <picture>
+                    <source srcset="images/logo.webp" type="image/webp">
+                    <img src="images/logo.png" alt="" width="161" height="164" fetchpriority="high">
+                </picture>
+                <p class="intro__names">Đình Điệp ♡ Kim Ngân</p>
+            </div>
         </div>
-
+        <div class="intro__half intro__half--r">
+            <div class="intro__inner">
+                <picture>
+                    <source srcset="images/logo.webp" type="image/webp">
+                    <img src="images/logo.png" alt="" width="161" height="164">
+                </picture>
+                <p class="intro__names">Đình Điệp ♡ Kim Ngân</p>
+            </div>
+        </div>
+        <div class="intro__line"></div>
     </div>
-    <!-- END PRELOAD --> <!-- HEADER -->
+    <script>
+        // Logo hiện lên -> đường kẻ vạch giữa -> hai nửa màn tách sang hai bên
+        (function() {
+            var intro = document.getElementById('intro');
+            if (!intro) return;
+            document.body.classList.add('intro-lock');
+            requestAnimationFrame(function() {
+                requestAnimationFrame(function() { intro.classList.add('s-in'); });
+            });
+            document.addEventListener('DOMContentLoaded', function() {
+                setTimeout(function() { intro.classList.add('s-line'); }, 1100);
+                setTimeout(function() {
+                    intro.classList.add('s-open');
+                    document.body.classList.remove('intro-lock');
+                }, 1650);
+                setTimeout(function() {
+                    intro.remove();
+                    if (window.AOS && AOS.refreshHard) AOS.refreshHard();
+                }, 2900);
+            });
+        })();
+    </script>
+    <!-- END INTRO --> <!-- HEADER -->
     <header>
         <section id="banner" class="banner">
             <img src="images/web/TUS_3257.jpg" alt="" fetchpriority="high" decoding="async" class="banner_top kenburns-top" data-aos="fade" data-aos-duration="3000">
@@ -1067,7 +1094,6 @@
     <script src="js/uikit.min.js" id="uikit js-js"></script>
     <script src="js/hearts.js" id="hearts-js"></script>
     <script src="js/uikit-icons.min.js" id="uikit icon-js"></script>
-    <script src="js/preloader.js" id="preloader js-js"></script>
     <script src="js/aos.js" id="aos js-js"></script>
     <script src="js/swiper-bundle.min.js" id="swiper slide-js"></script>
     <script src="js/scrollreveal.min.js" id="scrollrevea-js"></script>
